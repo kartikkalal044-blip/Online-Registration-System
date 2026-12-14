@@ -1,0 +1,31 @@
+-- Optional: config.php creates this table automatically.
+-- Run this while connected to the registration_db database if you prefer manual setup.
+CREATE TABLE IF NOT EXISTS application_records (
+    id BIGINT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+    application_code VARCHAR(32) NOT NULL UNIQUE,
+    full_name VARCHAR(120) NOT NULL,
+    date_of_birth DATE NOT NULL,
+    gender VARCHAR(30) NOT NULL,
+    father_name VARCHAR(120) NOT NULL,
+    mother_name VARCHAR(120) NOT NULL,
+    nationality VARCHAR(80) NOT NULL,
+    email VARCHAR(160) NOT NULL,
+    mobile VARCHAR(20) NOT NULL,
+    alternate_mobile VARCHAR(20) DEFAULT NULL,
+    address TEXT NOT NULL,
+    city VARCHAR(80) NOT NULL,
+    state VARCHAR(80) NOT NULL,
+    pin_code VARCHAR(12) NOT NULL,
+    qualification VARCHAR(100) NOT NULL,
+    institution VARCHAR(180) NOT NULL,
+    university_board VARCHAR(160) NOT NULL,
+    course_branch VARCHAR(120) NOT NULL,
+    passing_year VARCHAR(10) NOT NULL,
+    percentage VARCHAR(20) NOT NULL,
+    application_category VARCHAR(80) NOT NULL,
+    purpose VARCHAR(180) NOT NULL,
+    skills_interests TEXT NOT NULL,
+    additional_comments TEXT DEFAULT NULL,
+    declaration_accepted TINYINT(1) NOT NULL DEFAULT 0,
+    submitted_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;

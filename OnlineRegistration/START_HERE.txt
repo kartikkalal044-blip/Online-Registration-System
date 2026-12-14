@@ -1,0 +1,42 @@
+FRESH ONLINE APPLICATION / REGISTRATION PORTAL
+===============================================
+
+This new project follows the two-page acknowledgement PDF you provided:
+- Personal information
+- Contact information
+- Educational information
+- Additional information (category, purpose, skills/interests, comments)
+- Declaration
+- Registration-success acknowledgement with application ID and submitted date
+
+SETUP
+1. Extract this ZIP into a NEW folder, for example:
+   C:\Users\<your-user>\Downloads\fresh_registration_portal
+2. Open config.php in Notepad or VS Code.
+3. Set $DB_PASS to your actual local MySQL root password.
+   Do not include angle brackets or quotation marks inside the password value.
+4. Make sure the MySQL Windows service is running.
+5. Open Command Prompt and change to this folder. Example:
+   cd C:\Users\<your-user>\Downloads\fresh_registration_portal
+6. Start PHP:
+   C:\php\php.exe -S localhost:8000
+7. Open:
+   http://localhost:8000
+
+DATABASE
+- Uses your existing database: registration_db
+- Creates a NEW table automatically: application_records
+- Does not delete or modify your old applications table.
+- Requires PHP extensions pdo_mysql and PDO.
+
+PRINTING
+- On the form page, use "Print blank / filled form" or Ctrl+P.
+- After submission, the acknowledgement page has "Print acknowledgement".
+- Print CSS keeps the actual form fields and receipt details visible.
+- In Chrome Print > More settings, keep Background graphics enabled for the closest color match.
+- Browser headers/footers can be unchecked if you do not want URL/date around the page.
+
+IMPORTANT
+- This is a local development project. For hosting, replace the database host,
+  database name, username and password with the values provided by your host.
+- Do not upload your local MySQL root password to a public repository.
